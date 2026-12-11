@@ -139,4 +139,4 @@ If the Discord page is blank, start with `STARGLASS_WEB_SAFE=1`. Crashes and Qt 
 
 ## Credits
 
-Starglass adapts its feature set, capture card notes and source setup tips from [protoHDMIcapture](https://github.com/mattiasbrandt/protoHDMIcapture) by Mattias Brandt, used under its MIT license option. See `NOTICE.txt`.
+CosmicAI
